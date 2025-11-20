@@ -1,2 +1,54 @@
-# ATM-system
-Console-based ATM system written in Java. Includes account management, balance operations, and transaction history with full unit test coverage
+# ATM Machine Service
+
+Консольный сервис банкомата, реализующий базовые операции со счетами: создание, работа с балансом, история операций и обработка бизнес-ошибок. Проект выполнен на чистой Java без использования сторонних фреймворков.
+
+## Функциональность
+
+- Создание банковского счета  
+- Просмотр баланса  
+- Пополнение счета  
+- Снятие средств  
+- Просмотр истории операций  
+- Обработка проверяемых (checked) бизнес-исключений  
+- Unit-тестирование с использованием JUnit  
+- Автоматическая генерация JavaDoc при сборке Maven
+
+## Используемые технологии
+
+- Java SE  
+- Maven  
+- JUnit  
+- JavaDoc  
+- Консольный интерфейс
+
+## Сборка и запуск
+
+### Сборка проекта
+
+```mvn clean package```
+
+### Запуск консольного приложения
+
+```mvn exec:java```
+
+## Генерация JavaDoc
+
+```mvn javadoc:javadoc```
+
+
+Документация будет доступна в каталоге:
+/target/site/apidocs
+
+## Тестирование
+
+Запуск всех unit-тестов:  
+```mvn test```
+
+## Бизнес-исключения
+
+- NoAccountProvidedExeption  
+- NoSuchAccountException  
+- NotEnoughMoneyException  
+- WrongPasswordException
+
+
